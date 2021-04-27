@@ -1,4 +1,3 @@
-# Dag 2:
 1. Lagt till dark theme och light theme toggler. Fixat diverse css design.
 2. Hur man skapar en dark theme toggler i VueJS.
 3. Hur man kan använda async created och created samtidigt eftersom att darkmode datan sparas i created och glitchar lite om man enbart har den i async created.
