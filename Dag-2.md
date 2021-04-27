@@ -8,5 +8,6 @@
 * Visa lista på saker man gillat och inte gillat. 
 * Fixa theme-toggle knapp i litet läge.
 * Lägg till gradient till buttons.
+*Göm toggler om height < 900
 
 ![Dag 2 Bild](https://i.imgur.com/E9VQOvv.png)
