@@ -6,6 +6,7 @@
 * Fixa async created & created. 
 * Lägg till sökfunktion så att man kan ändra tag. 
 * Visa lista på saker man gillat och inte gillat. 
-* Fixa theme-toggle knapp i litet läge
+* Fixa theme-toggle knapp i litet läge.
+* Lägg till gradient till buttons.
 
 ![Dag 2 Bild](https://i.imgur.com/E9VQOvv.png)
